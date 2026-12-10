@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Hero() {
   return (
-    <section className="sheet sheet--hero tw:bg-[radial-gradient(80%_55%_at_50%_100%,#fcc80c2e,#0000_70%),linear-gradient(#fcfbf7_0%,#f7f4ea_100%)] tw:p-0" id="top">
+    <section className="sheet sheet--hero tw:bg-[radial-gradient(80%_55%_at_50%_100%,#fcc80c2e,#0000_70%),linear-gradient(#fcfbf7_0%,#f7f4ea_100%)] tw:p-0 tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top" id="top">
       {"\n      "}
       <div className="hero__stage tw:sticky tw:top-0 tw:z-0 tw:mb-[-100vh] tw:h-screen" aria-hidden="true">
         {"\n        "}
@@ -58,7 +58,7 @@ export function Hero() {
         <div className="hero__ctas tw:mt-9 tw:flex tw:flex-wrap tw:justify-center tw:gap-3" data-hero-in="">
           {"\n          "}
           <a
-            className="btn btn--black btn--lg"
+            className="btn btn--black btn--lg tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a] tw:min-h-[58px] tw:px-[34px] tw:py-[18px] tw:text-[17px]"
             href="https://thedesignocracy.com/contact/"
             data-magnetic=""
             data-track="book_hero"
@@ -67,7 +67,7 @@ export function Hero() {
           </a>
           {"\n          "}
           <a
-            className="btn btn--white btn--lg"
+            className="btn btn--white btn--lg tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-white tw:text-[var(--ink)] tw:shadow-[inset_0_0_0_1.5px_#d6d5cf] tw:hover:shadow-[inset_0_0_0_1.5px_var(--ink)] tw:min-h-[58px] tw:px-[34px] tw:py-[18px] tw:text-[17px]"
             href="#review"
             data-magnetic=""
             data-track="review_hero"

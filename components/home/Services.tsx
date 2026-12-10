@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Services() {
   return (
-    <section className="sheet sheet--white" id="services">
+    <section className="sheet sheet--white tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-white" id="services">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--left"
@@ -10,7 +10,7 @@ export function Services() {
         aria-hidden="true"
       ></span>
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
         <div className="stack" data-stack="">
           {"\n          "}
@@ -18,19 +18,19 @@ export function Services() {
             {"\n            "}
             <div className="head-row">
               {"\n              "}
-              <h2 className="h2" data-split="">
+              <h2 className="h2 tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance" data-split="">
                 {"Every discipline you need, in one team with one process."}
               </h2>
               {"\n              "}
               <div className="head-row__side" data-fade="">
                 {"\n                "}
-                <p className="lead">
+                <p className="lead tw:max-w-[46ch] tw:text-[clamp(18px,1.4vw,21px)] tw:text-[var(--muted)] tw:text-pretty">
                   {
                     "Design, engineering, strategy and AI, built to work together so nothing falls through the cracks."
                   }
                 </p>
                 {"\n                "}
-                <a className="btn btn--yellow" href="services/">
+                <a className="btn btn--yellow tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--yellow)] tw:text-[var(--ink)] tw:hover:bg-[#ffd43b]" href="services/">
                   {"See all services"}
                 </a>
                 {"\n              "}

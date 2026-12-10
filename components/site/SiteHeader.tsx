@@ -179,7 +179,7 @@ export function SiteHeader() {
         </a>
         {"\n      "}
         <a
-          className="btn btn--black nav__cta"
+          className="btn btn--black nav__cta tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a]"
           href="https://thedesignocracy.com/contact/"
           data-magnetic=""
           data-track="book_nav"

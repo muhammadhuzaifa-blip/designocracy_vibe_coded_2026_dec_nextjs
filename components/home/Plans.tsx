@@ -4,13 +4,13 @@ export function Plans() {
   return (
     <section className="plans" id="plans" aria-labelledby="sub-title">
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
-        <h2 className="h2 h2--center" id="sub-title" data-split="">
+        <h2 className="h2 h2--center tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance tw:mx-auto tw:max-w-[18ch] tw:text-center" id="sub-title" data-split="">
           {"One subscription. The services you pick."}
         </h2>
         {"\n        "}
-        <p className="lead lead--center" data-fade="">
+        <p className="lead lead--center tw:max-w-[46ch] tw:text-[clamp(18px,1.4vw,21px)] tw:text-[var(--muted)] tw:text-pretty tw:mx-auto tw:mt-5 tw:text-center" data-fade="">
           {
             "For ongoing work, pick one or more services, from social posts and ad creative to email and site updates. Your monthly price is based on what you choose."
           }
@@ -182,7 +182,7 @@ export function Plans() {
             </div>
             {"\n            "}
             <a
-              className="btn btn--yellow btn--lg"
+              className="btn btn--yellow btn--lg tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--yellow)] tw:text-[var(--ink)] tw:hover:bg-[#ffd43b] tw:min-h-[58px] tw:px-[34px] tw:py-[18px] tw:text-[17px]"
               href="https://thedesignocracy.com/pricing/"
               data-magnetic=""
               data-track="pricing_plans"

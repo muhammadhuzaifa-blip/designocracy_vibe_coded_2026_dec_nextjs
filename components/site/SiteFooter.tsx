@@ -31,7 +31,7 @@ export function SiteFooter() {
         {"\n    "}
       </a>
       {"\n    "}
-      <div className="footer__in wrap">
+      <div className="footer__in wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n      "}
         <div className="footer__top">
           {"\n        "}
@@ -50,14 +50,14 @@ export function SiteFooter() {
             {"\n          "}
             <div className="footer__btns">
               <a
-                className="btn btn--yellow"
+                className="btn btn--yellow tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--yellow)] tw:text-[var(--ink)] tw:hover:bg-[#ffd43b]"
                 href="https://thedesignocracy.com/contact/"
                 data-track="book_footer_btn"
               >
                 {"Book a Call"}
               </a>
               <a
-                className="btn btn--white"
+                className="btn btn--white tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-white tw:text-[var(--ink)] tw:shadow-[inset_0_0_0_1.5px_#d6d5cf] tw:hover:shadow-[inset_0_0_0_1.5px_var(--ink)]"
                 href="https://thedesignocracy.com/contact/"
                 data-track="quote_footer_btn"
               >

@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function HowItWorks() {
   return (
-    <section className="sheet sheet--white how" id="how">
+    <section className="sheet sheet--white how tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-white" id="how">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--left"
@@ -23,15 +23,15 @@ export function HowItWorks() {
         ></path>
       </svg>
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
         <div className="head-row head-row--center">
           {"\n          "}
-          <h2 className="h2 h2--center" data-split="">
+          <h2 className="h2 h2--center tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance tw:mx-auto tw:max-w-[18ch] tw:text-center" data-split="">
             {"How a project with us runs."}
           </h2>
           {"\n          "}
-          <p className="lead lead--center" data-fade="">
+          <p className="lead lead--center tw:max-w-[46ch] tw:text-[clamp(18px,1.4vw,21px)] tw:text-[var(--muted)] tw:text-pretty tw:mx-auto tw:mt-5 tw:text-center" data-fade="">
             {
               "Strategy, design, engineering and growth under one roof. We don't hand over a deliverable and disappear: every engagement is built around speed and measurable outcomes."
             }
@@ -125,7 +125,7 @@ export function HowItWorks() {
                   }
                 </p>
                 <a
-                  className="btn btn--black"
+                  className="btn btn--black tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a]"
                   href="https://thedesignocracy.com/contact/"
                   data-track="book_how"
                 >

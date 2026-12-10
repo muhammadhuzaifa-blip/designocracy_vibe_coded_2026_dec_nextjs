@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Reviews() {
   return (
-    <section className="sheet sheet--black reviews" id="reviews">
+    <section className="sheet sheet--black reviews tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-[var(--ink)] tw:text-white" id="reviews">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--right"
@@ -23,9 +23,9 @@ export function Reviews() {
         ></path>
       </svg>
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
-        <h2 className="h2 h2--center" data-split="">
+        <h2 className="h2 h2--center tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance tw:mx-auto tw:max-w-[18ch] tw:text-center" data-split="">
           {"Don't take our word for it. Listen to our partners."}
         </h2>
         {"\n        "}

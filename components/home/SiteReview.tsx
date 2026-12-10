@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function SiteReview() {
   return (
-    <section className="sheet sheet--yellow cta" id="review">
+    <section className="sheet sheet--yellow cta tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-[var(--yellow)]" id="review">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--right"
@@ -10,14 +10,14 @@ export function SiteReview() {
         aria-hidden="true"
       ></span>
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
         <h2 className="cta__title" data-split="">
           {"Every week with the wrong team is revenue you are not making."}
         </h2>
         {"\n        "}
         <a
-          className="btn btn--black btn--lg"
+          className="btn btn--black btn--lg tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a] tw:min-h-[58px] tw:px-[34px] tw:py-[18px] tw:text-[17px]"
           href="https://thedesignocracy.com/contact/"
           data-magnetic=""
           data-track="book_cta"
@@ -195,7 +195,7 @@ export function SiteReview() {
               </label>
               {"\n              "}
               <button
-                className="btn btn--black"
+                className="btn btn--black tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a]"
                 type="submit"
                 data-track="review_submit"
               >

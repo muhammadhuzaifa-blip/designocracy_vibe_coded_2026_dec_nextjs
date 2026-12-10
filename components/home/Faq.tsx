@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Faq() {
   return (
-    <section className="sheet sheet--white faq" id="faq">
+    <section className="sheet sheet--white faq tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-white" id="faq">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--left"
@@ -23,20 +23,20 @@ export function Faq() {
         ></path>
       </svg>
       {"\n      "}
-      <div className="wrap faq__grid">
+      <div className="wrap faq__grid tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
         <div className="faq__intro">
           {"\n          "}
-          <h2 className="h2" data-split="">
+          <h2 className="h2 tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance" data-split="">
             {"The questions we hear before every project."}
           </h2>
           {"\n          "}
-          <p className="lead" data-fade="">
+          <p className="lead tw:max-w-[46ch] tw:text-[clamp(18px,1.4vw,21px)] tw:text-[var(--muted)] tw:text-pretty" data-fade="">
             {"Still unsure? Talk to the people who'd do the work."}
           </p>
           {"\n          "}
           <a
-            className="btn btn--black"
+            className="btn btn--black tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--ink)] tw:text-white tw:hover:bg-[#2a2a2a]"
             href="https://thedesignocracy.com/contact/"
             data-fade=""
             data-track="book_faq"

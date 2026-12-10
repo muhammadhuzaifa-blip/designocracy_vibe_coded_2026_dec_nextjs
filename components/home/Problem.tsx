@@ -2,7 +2,7 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Problem() {
   return (
-    <section className="sheet sheet--black problem" id="problem">
+    <section className="sheet sheet--black problem tw:relative tw:m-[var(--gap)] tw:overflow-clip tw:rounded-[var(--radius)] tw:py-[clamp(88px,10vw,150px)] tw:origin-top tw:bg-[var(--ink)] tw:text-white" id="problem">
       {"\n      "}
       <span
         className="obj-anchor obj-anchor--right"
@@ -23,24 +23,24 @@ export function Problem() {
         ></path>
       </svg>
       {"\n      "}
-      <div className="wrap">
+      <div className="wrap tw:grid tw:gap-[clamp(40px,5vw,64px)] tw:max-[640px]:grid-cols-[minmax(0,1fr)] tw:mx-auto tw:w-full tw:max-w-[calc(var(--wrap)+2*var(--pad))] tw:px-[var(--pad)]">
         {"\n        "}
-        <div className="problem__head">
+        <div className="problem__head tw:grid tw:grid-cols-[1.25fr_.75fr] tw:items-end tw:gap-[clamp(24px,4vw,64px)] tw:max-[1000px]:grid-cols-1">
           {"\n          "}
-          <div className="problem__title">
+          <div className="problem__title tw:grid tw:justify-items-start tw:gap-[22px]">
             {"\n            "}
             <p className="chip" data-fade="">
               <span className="chip__dot"></span>
               {"The real bottleneck"}
             </p>
             {"\n            "}
-            <h2 className="h2" data-split="" data-hl="faster">
+            <h2 className="h2 tw:max-w-[15ch] tw:text-[clamp(36px,4.6vw,68px)] tw:leading-[1.04] tw:font-semibold tw:tracking-[-.04em] tw:text-balance" data-split="" data-hl="faster">
               {"Your plans move faster than your agency."}
             </h2>
             {"\n          "}
           </div>
           {"\n          "}
-          <p className="lead" data-fade="">
+          <p className="lead tw:max-w-[46ch] tw:text-[clamp(18px,1.4vw,21px)] tw:text-[var(--muted)] tw:text-pretty" data-fade="">
             {
               "New launch, new market, new campaign. The date is fixed, and the work still takes weeks."
             }
@@ -50,7 +50,7 @@ export function Problem() {
         {"\n        "}
         <div className="problem__track">
           {"\n        "}
-          <ol className="problem__list">
+          <ol className="problem__list tw:m-0 tw:grid tw:list-none tw:grid-cols-3 tw:gap-4 tw:p-0 tw:max-[1000px]:grid-cols-1 tw:max-[640px]:sticky tw:max-[640px]:top-[max(84px,50svh-230px)] tw:max-[640px]:flex tw:max-[640px]:items-stretch tw:max-[640px]:gap-2.5">
             {"\n          "}
             <li className="pcard" data-fade="">
               {"\n            "}
@@ -192,9 +192,9 @@ export function Problem() {
           {"\n        "}
         </div>
         {"\n        "}
-        <div className="problem__fix" data-fade="">
+        <div className="problem__fix tw:flex tw:items-center tw:gap-[18px] tw:rounded-3xl tw:bg-[#161616] tw:py-4 tw:pr-4 tw:pl-[18px] tw:shadow-[inset_0_0_0_1px_#ffffff14] tw:max-[640px]:flex-wrap tw:max-[640px]:p-5" data-fade="">
           {"\n          "}
-          <span className="problem__mark" aria-hidden="true">
+          <span className="problem__mark tw:grid tw:size-[52px] tw:flex-none tw:place-items-center tw:rounded-full tw:bg-[var(--yellow)]" aria-hidden="true">
             <svg viewBox="0 0 35 33">
               <use href="#d-mark" fill="#151515"></use>
             </svg>
@@ -207,7 +207,7 @@ export function Problem() {
             }
           </p>
           {"\n          "}
-          <a className="btn btn--yellow" href="#services">
+          <a className="btn btn--yellow tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-2 tw:rounded-full tw:px-7 tw:py-3.5 tw:text-base tw:leading-none tw:font-[650] tw:whitespace-nowrap tw:transition-[background,color,box-shadow,transform] tw:duration-300 tw:ease-[var(--ease)] tw:active:scale-[.97] tw:bg-[var(--yellow)] tw:text-[var(--ink)] tw:hover:bg-[#ffd43b]" href="#services">
             {"See how it works "}
             <span aria-hidden="true">{"↓"}</span>
           </a>

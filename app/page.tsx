@@ -47,12 +47,6 @@ export default function Page() {
         type="module"
         strategy="afterInteractive"
       />
-      <Script src="/form/forms.js?v=2" strategy="afterInteractive" />
-      <Script
-        src="/assets/testimonials-video.js?v=2"
-        strategy="afterInteractive"
-      />
-      <Script src="/assets/reveal-guard.js" strategy="afterInteractive" />
     </>
   );
 }

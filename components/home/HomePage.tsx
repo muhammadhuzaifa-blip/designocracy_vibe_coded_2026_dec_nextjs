@@ -18,6 +18,7 @@ import { MobileMenu } from "@/components/site/MobileMenu";
 import { MobileDock } from "@/components/site/MobileDock";
 import { ReplyStatus } from "@/components/site/ReplyStatus";
 import { MobileBar } from "@/components/site/MobileBar";
+import { HomeEnhancements } from "@/components/home/HomeEnhancements";
 
 export function HomePage() {
   return (
@@ -44,6 +45,7 @@ export function HomePage() {
       <MobileDock />
       <ReplyStatus />
       <MobileBar />
+      <HomeEnhancements />
     </>
   );
 }

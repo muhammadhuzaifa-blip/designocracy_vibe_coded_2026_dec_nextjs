@@ -2,25 +2,25 @@
 // Ported from the original homepage. Keep data attributes: the animation controllers use them.
 export function Hero() {
   return (
-    <section className="sheet sheet--hero" id="top">
+    <section className="sheet sheet--hero tw:bg-[radial-gradient(80%_55%_at_50%_100%,#fcc80c2e,#0000_70%),linear-gradient(#fcfbf7_0%,#f7f4ea_100%)] tw:p-0" id="top">
       {"\n      "}
-      <div className="hero__stage" aria-hidden="true">
+      <div className="hero__stage tw:sticky tw:top-0 tw:z-0 tw:mb-[-100vh] tw:h-screen" aria-hidden="true">
         {"\n        "}
         <div className="hero__bg" data-hero-bg=""></div>
         {"\n        "}
-        <canvas className="hero__canvas" data-hero-canvas=""></canvas>
+        <canvas className="hero__canvas tw:absolute tw:inset-0 tw:block tw:h-full tw:w-full" data-hero-canvas=""></canvas>
         {"\n      "}
       </div>
       {"\n\n      "}
-      <div className="hero">
+      <div className="hero tw:relative tw:z-2 tw:flex tw:min-h-[calc(100vh-var(--ticker)-var(--gap)*2)] tw:flex-col tw:items-center tw:justify-center tw:px-[var(--pad)] tw:pt-[130px] tw:pb-24 tw:text-center">
         {"\n        "}
-        <p className="hero__eyebrow" data-hero-in="">
+        <p className="hero__eyebrow tw:inline-flex tw:items-center tw:gap-2.5 tw:rounded-full tw:bg-white tw:px-4 tw:py-2 tw:text-sm tw:font-semibold tw:shadow-[0_0_0_1px_var(--line)]" data-hero-in="">
           <span className="dot"></span>
           {"Launching, rebranding or scaling up?"}
         </p>
         {"\n        "}
         <h1
-          className="hero__title"
+          className="hero__title tw:mt-6 tw:max-w-[16ch] tw:text-[clamp(44px,6vw,92px)] tw:leading-[.98] tw:font-semibold tw:tracking-[-.05em] tw:text-balance"
           aria-label="The creative team top-tier brands keep on speed dial."
         >
           <span className="w" aria-hidden="true">
@@ -49,13 +49,13 @@ export function Hero() {
           </span>
         </h1>
         {"\n        "}
-        <p className="hero__sub" data-hero-in="">
+        <p className="hero__sub tw:mt-7 tw:max-w-[46ch] tw:text-[clamp(18px,1.5vw,21px)] tw:text-[#3e3e42] tw:text-balance" data-hero-in="">
           {
             "Design, engineering and growth from one team. Trusted by 200+ ecommerce, tech and event brands to launch fast."
           }
         </p>
         {"\n        "}
-        <div className="hero__ctas" data-hero-in="">
+        <div className="hero__ctas tw:mt-9 tw:flex tw:flex-wrap tw:justify-center tw:gap-3" data-hero-in="">
           {"\n          "}
           <a
             className="btn btn--black btn--lg"
@@ -77,7 +77,7 @@ export function Hero() {
           {"\n        "}
         </div>
         {"\n        "}
-        <ul className="hero__proof" data-hero-in="">
+        <ul className="hero__proof tw:mt-7 tw:flex tw:list-none tw:flex-wrap tw:justify-center tw:gap-x-7 tw:gap-y-2 tw:text-[15px] tw:text-[var(--muted)]" data-hero-in="">
           {"\n          "}
           <li>
             <a

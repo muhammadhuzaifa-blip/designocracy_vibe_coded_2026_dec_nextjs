@@ -43,7 +43,7 @@ export default function Page() {
       />
       <HomePage />
       <Script
-        src="/assets/main-DsaW7IAj.js?v=4"
+        src="/assets/main-DsaW7IAj.js?v=5"
         type="module"
         strategy="afterInteractive"
       />

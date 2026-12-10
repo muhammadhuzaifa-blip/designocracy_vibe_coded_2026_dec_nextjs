@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Designocracy",
+      "description": "AI Native Design & Growth Agency",
+      "url": "https://thedesignocracy.com/",
+      "logo": "/assets/remote-images/637bf1cb8d05-dc_logo.svg",
+      "telephone": "+1-855-955-1486",
+      "sameAs": [
+        "https://clutch.co/profile/designocracy",
+        "https://www.trustpilot.com/review/thedesignocracy.com",
+        "https://www.facebook.com/thedesignocracy/",
+        "https://www.instagram.com/thedesignocracy/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "We tried a freelancer, a template or AI. Why would this be different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because one team owns the copy, design and build. Most sites stall in the gaps between a writer, a designer and a developer. Ours are made together by people who sit side by side, with a project manager keeping it moving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most projects are a one-time price set by the scope, with a fixed quote before work starts. For ongoing work, subscriptions start at $499 a month and are priced on the services you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our launch is in a few weeks. Is that enough time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. Tell us the date upfront and we will be honest about what is feasible, then plan the work backwards from it. We don't overpromise, and 98% of our projects ship on time or early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast will we see work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turnaround starts at 24 hours. Most design requests take one to three business days. Development work varies by scope, but you get a clear timeline before it starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you keep the parts of our site that already work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We start with what your site does today, keep the pages and copy that convert, and fix what doesn't. A full rebuild is never the default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need a full rebrand to get a new site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. If your brand works, we design within it. If it's holding you back, we'll say so, and a refresh can run as part of the same project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you write the copy, or do we?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do. Copywriters work alongside the designers and developers, so the words and the design are made together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "We're not in the same country. How do we work together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work with clients across the US, Middle East and Southeast Asia, with regular video calls in every engagement. If you are in Jakarta, Dubai or the US, in-person is an option too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is this best for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Growth-stage brands, funded startups and established businesses that need design and development done fast, without hiring in-house or managing a slow agency."
+          }
+        }
+      ]
+    }
+  ]
+}

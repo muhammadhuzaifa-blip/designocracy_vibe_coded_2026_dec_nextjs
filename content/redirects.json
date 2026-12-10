@@ -1,0 +1,642 @@
+[
+  {
+    "source": "/web-design-and-development",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/thank-you",
+    "destination": "/contact/"
+  },
+  {
+    "source": "/industry",
+    "destination": "/industries/"
+  },
+  {
+    "source": "/industry/agriculture-farming",
+    "destination": "/industries/"
+  },
+  {
+    "source": "/industry/architecture",
+    "destination": "/industries/professional-services/"
+  },
+  {
+    "source": "/industry/catholic-parish",
+    "destination": "/industries/nonprofits/"
+  },
+  {
+    "source": "/industry/charity",
+    "destination": "/industries/nonprofits/"
+  },
+  {
+    "source": "/industry/consulting",
+    "destination": "/industries/professional-services/"
+  },
+  {
+    "source": "/industry/contractor",
+    "destination": "/industries/construction-and-home-services/"
+  },
+  {
+    "source": "/industry/environment",
+    "destination": "/industries/"
+  },
+  {
+    "source": "/industry/fashion",
+    "destination": "/industries/fashion-and-apparel/"
+  },
+  {
+    "source": "/industry/gaming",
+    "destination": "/industries/media-and-entertainment/"
+  },
+  {
+    "source": "/industry/handyman",
+    "destination": "/industries/construction-and-home-services/"
+  },
+  {
+    "source": "/industry/health-and-wellnes",
+    "destination": "/industries/wellness-and-fitness/"
+  },
+  {
+    "source": "/industry/landscaping",
+    "destination": "/industries/construction-and-home-services/"
+  },
+  {
+    "source": "/industry/law-firm",
+    "destination": "/industries/legal/"
+  },
+  {
+    "source": "/industry/real-state",
+    "destination": "/industries/real-estate/"
+  },
+  {
+    "source": "/industry/restaurant",
+    "destination": "/industries/food-and-beverage/"
+  },
+  {
+    "source": "/industry/start-up",
+    "destination": "/industries/startups/"
+  },
+  {
+    "source": "/industry/tech",
+    "destination": "/industries/tech/"
+  },
+  {
+    "source": "/industry/wedding-venue",
+    "destination": "/industries/events/"
+  },
+  {
+    "source": "/services/abbotsford-ca-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/akron-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/allentown-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/amazon-seo-services",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/architect-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/austin-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/auto-repair-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/auto-repair-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/baltimore-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/baton-rouge-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/birmingham-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/boca-raton-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/boise-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/boulder-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/bozeman-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/bozeman-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/bristol-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/cambridge-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/chandler-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/chicago-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/chiropractor-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/clearwater-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/clearwater-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/columbia-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/columbia-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/corpus-christi-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/custom-web-design",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/daytona-beach-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/delray-beach-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/dentist-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/denver-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/destin-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/detroit-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/doctor-on-demand-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/dublin-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/durham-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/durham-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/ecommerce-web-design",
+    "destination": "/services/engineering/ecommerce-web-design-and-development/"
+  },
+  {
+    "source": "/services/enterprise-seo-audit-services",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/fayetteville-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/fort-lauderdale-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/fort-wayne-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/franchise-seo",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/frisco-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/funeral-home-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/georgetown-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/gilbert-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/grand-rapids-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/green-bay-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/halifax-ca-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/hamilton-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/harrisburg-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/law-firm-web-design-company",
+    "destination": "/industries/legal/"
+  },
+  {
+    "source": "/services/local-seo",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/memphis-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/naples-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/nashville-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/newport-beach-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/norfolk-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/nyc-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/oakville-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/phoenix-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/plano-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/responsive-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/richmond-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/richmond-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/roseville-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/san-antonio-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/san-diego-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/san-francisco-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/santa-barbara-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/shopify-seo",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/shopify-web-design-company",
+    "destination": "/services/engineering/shopify/"
+  },
+  {
+    "source": "/services/surrey-ca-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/tacoma-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/tampa-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/tampa-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/tourism-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/tree-service-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/urgent-care-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/veterinarian-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/visalia-web-design-company",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/services/washington-dc-seo-company",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/services/web-app-development",
+    "destination": "/services/engineering/custom-web-apps/"
+  },
+  {
+    "source": "/services/web-design",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/blog/best-law-firm-web-design-companies",
+    "destination": "/industries/legal/"
+  },
+  {
+    "source": "/blog/professional-web-design-matters-in-birmingham",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/blog/web-application-development-process-tools-examples",
+    "destination": "/services/engineering/custom-web-apps/"
+  },
+  {
+    "source": "/our_work/uncon-bali",
+    "destination": "/our-work/uncon-bali/"
+  },
+  {
+    "source": "/our_work/tech-universal-ventures",
+    "destination": "/our-work/tech-universal-ventures/"
+  },
+  {
+    "source": "/our_work/sondors",
+    "destination": "/our-work/sondors/"
+  },
+  {
+    "source": "/our_work/chill-caterpillar",
+    "destination": "/our-work/chill-caterpillar/"
+  },
+  {
+    "source": "/our_work/eth-bali",
+    "destination": "/our-work/eth-bali/"
+  },
+  {
+    "source": "/our_work/future-fest",
+    "destination": "/our-work/future-fest/"
+  },
+  {
+    "source": "/our_work/future-humans",
+    "destination": "/our-work/future-humans/"
+  },
+  {
+    "source": "/our_work/pilathon",
+    "destination": "/our-work/pilathon/"
+  },
+  {
+    "source": "/our_work/saudi-bridge",
+    "destination": "/our-work/saudi-bridge/"
+  },
+  {
+    "source": "/our_work/marshal-training",
+    "destination": "/our-work/marshal-training/"
+  },
+  {
+    "source": "/our_work/unstoppable-now",
+    "destination": "/our-work/unstoppable-now/"
+  },
+  {
+    "source": "/our_work/pipsqueaks",
+    "destination": "/our-work/pipsqueaks/"
+  },
+  {
+    "source": "/branding",
+    "destination": "/services/design/branding/"
+  },
+  {
+    "source": "/ui-ux",
+    "destination": "/services/design/ui-ux/"
+  },
+  {
+    "source": "/presentation-design",
+    "destination": "/services/design/presentation-design/"
+  },
+  {
+    "source": "/ebooks-and-report-design",
+    "destination": "/services/design/ebooks-and-report-design/"
+  },
+  {
+    "source": "/print-design",
+    "destination": "/services/design/print-design/"
+  },
+  {
+    "source": "/merchandise-design-packaging",
+    "destination": "/services/design/merchandise-design-packaging/"
+  },
+  {
+    "source": "/illustration",
+    "destination": "/services/design/illustration/"
+  },
+  {
+    "source": "/web-design-development",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/wordpress",
+    "destination": "/services/engineering/wordpress/"
+  },
+  {
+    "source": "/shopify",
+    "destination": "/services/engineering/shopify/"
+  },
+  {
+    "source": "/ecommerce-web-design-and-development",
+    "destination": "/services/engineering/ecommerce-web-design-and-development/"
+  },
+  {
+    "source": "/mobile-app-development",
+    "destination": "/services/engineering/mobile-app-development/"
+  },
+  {
+    "source": "/seo-services",
+    "destination": "/services/strategy/seo-services/"
+  },
+  {
+    "source": "/social-media-marketing",
+    "destination": "/services/strategy/social-media-marketing/"
+  },
+  {
+    "source": "/concept-creation",
+    "destination": "/services/strategy/concept-creation/"
+  },
+  {
+    "source": "/specialized-production-services",
+    "destination": "/services/design/motion-design-video/"
+  },
+  {
+    "source": "/video-production",
+    "destination": "/services/design/motion-design-video/"
+  },
+  {
+    "source": "/motion-design",
+    "destination": "/services/design/motion-design-video/"
+  },
+  {
+    "source": "/immersive-design",
+    "destination": "/services/design/"
+  },
+  {
+    "source": "/email-creation",
+    "destination": "/services/design/email-design/"
+  },
+  {
+    "source": "/web-design",
+    "destination": "/services/engineering/web-design-development/"
+  },
+  {
+    "source": "/design-systems",
+    "destination": "/services/design/design-systems/"
+  },
+  {
+    "source": "/product-design",
+    "destination": "/services/design/ui-ux/"
+  },
+  {
+    "source": "/ai-services",
+    "destination": "/services/ai/"
+  },
+  {
+    "source": "/ai-powered-creative",
+    "destination": "/services/ai/ai-creative/"
+  },
+  {
+    "source": "/ai-consulting",
+    "destination": "/services/ai/ai-strategy/"
+  },
+  {
+    "source": "/marketing-services",
+    "destination": "/services/strategy/"
+  },
+  {
+    "source": "/marketing-strategy",
+    "destination": "/services/strategy/"
+  },
+  {
+    "source": "/copywriting-2",
+    "destination": "/services/strategy/messaging-copywriting/"
+  },
+  {
+    "source": "/social-media-creative",
+    "destination": "/services/design/social-media-creative/"
+  },
+  {
+    "source": "/illustration-design",
+    "destination": "/services/design/illustration/"
+  },
+  {
+    "source": "/ebooks-report-design",
+    "destination": "/services/design/ebooks-and-report-design/"
+  },
+  {
+    "source": "/packaging-merchandise-design",
+    "destination": "/services/design/merchandise-design-packaging/"
+  },
+  {
+    "source": "/ad-creative",
+    "destination": "/services/design/ad-creative/"
+  },
+  {
+    "source": "/creative-designs",
+    "destination": "/services/design/"
+  },
+  {
+    "source": "/video-testimonials/*",
+    "destination": "/customer-stories/"
+  },
+  {
+    "source": "/blog/category/*",
+    "destination": "/blog/"
+  },
+  {
+    "source": "/blog/tag/*",
+    "destination": "/blog/"
+  },
+  {
+    "source": "/blog/author/*",
+    "destination": "/blog/"
+  }
+]

@@ -1,0 +1,12 @@
+.ar-page .ar-prose .article-table-scroll{max-width:100%;overflow-x:auto;margin:2em 0;border-radius:18px;border:1px solid #e6e5e0}
+.ar-page .ar-prose .article-table-scroll table{width:100%;min-width:520px;border-collapse:collapse;font-size:15px;line-height:1.5}
+.ar-page .ar-prose .article-table-scroll :is(th,td){padding:14px 18px;text-align:left;vertical-align:top;border-bottom:1px solid #e6e5e0}
+.ar-page .ar-prose .article-table-scroll th{background:var(--ink);color:var(--paper)}
+.ar-page .ar-prose .article-table-scroll tr:last-child :is(th,td){border-bottom:0}
+.ar-page .ar-prose :is(img,video,iframe){max-width:100%;height:auto;border-radius:18px}
+.ar-page .ar-prose .article-faq{margin-top:3em}
+.ar-page .ar-prose .article-faq .qa{border-bottom:1px solid #e6e5e0}
+.ar-page .ar-prose .article-faq .qa summary{cursor:pointer;padding:16px 0;font-weight:600;color:var(--ink)}
+.ar-page .ar-prose .article-faq .qa__a{padding-bottom:16px}
+.ar-page .ar-prose .article-faq .qa__a p{margin:0}
+.ar-page .ar-prose .ar-end{margin-top:3em}
